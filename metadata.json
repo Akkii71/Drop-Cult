@@ -1,0 +1,8 @@
+{
+  "name": "DROP_CULT",
+  "description": "A high-fashion, Gen-Z streetwear e-commerce platform that blends e-commerce with social feed and music culture.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
